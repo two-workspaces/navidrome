@@ -6,7 +6,7 @@
 
 ## Screenshots
 
-![Navidrome album library](https://raw.githubusercontent.com/nomideusz/navidrome-railway/main/images/01.jpg)
+![Navidrome album library](https://raw.githubusercontent.com/two-workspaces/navidrome/main/images/01.jpg)
 
 ## About Hosting Navidrome
 
@@ -26,7 +26,7 @@ This template runs Navidrome as a single Railway service with one extra superpow
 
 - [Navidrome documentation](https://www.navidrome.org/docs/)
 - [Subsonic-compatible apps list](https://www.navidrome.org/docs/overview/#apps)
-- [Template source on GitHub](https://github.com/nomideusz/navidrome-railway)
+- [Template source on GitHub](https://github.com/two-workspaces/navidrome)
 
 ### Implementation Details
 
