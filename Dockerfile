@@ -1,4 +1,4 @@
-FROM ghcr.io/navidrome/navidrome:0.64.2
+FROM ghcr.io/navidrome/navidrome:0.65.0
 
 # Single-service image for Railway: Navidrome (:4533) + Filebrowser (:8080)
 # in one container sharing one volume — Railway volumes can't be shared across
